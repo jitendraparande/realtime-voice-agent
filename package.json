@@ -1,0 +1,43 @@
+{
+  "name": "voiceagent-openaisdk",
+  "version": "0.1.0",
+  "description": "Express TypeScript client app using OpenAI Agent SDK to connect with local real-time voice server",
+  "type": "module",
+  "main": "dist/voiceAgent.js",
+  "scripts": {
+    "dev": "ts-node-dev --respawn --transpile-only src/voiceAgent.ts",
+    "build": "rm -rf dist && tsc",
+    "start": "node dist/voiceAgent.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "openai",
+    "agents",
+    "express",
+    "typescript",
+    "voice"
+  ],
+  "author": "Jitendra Parande",
+  "license": "MIT",
+  "dependencies": {
+    "@openai/agents": "^0.8.3",
+    "@openai/agents-realtime": "^0.8.3",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.0",
+    "openai": "^6.27.0",
+    "ws": "^8.18.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.7.5",
+    "@types/ws": "^8.5.12",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.6.2"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
